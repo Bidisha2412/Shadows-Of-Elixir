@@ -1,0 +1,384 @@
+<!DOCTYPE html><html class="h-full bg-surface" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#594042", "outline-variant": "#d1c5b6", "primary-container": "#c5a46d", "secondary-fixed": "#fedadb", "tertiary-fixed": "#f4dddd", "primary-fixed-dim": "#e5c188", "on-tertiary-fixed": "#241919", "outline": "#7f7669", "surface-container": "#f9ebe5", "error": "#ba1a1a", "on-secondary-fixed": "#2a1617", "surface-bright": "#fff8f5", "secondary": "#725859", "surface-container-highest": "#ede0da", "background": "#fff8f5", "tertiary-container": "#b8a4a4", "on-tertiary": "#ffffff", "on-background": "#211a17", "on-secondary-container": "#775c5d", "secondary-container": "#fbd7d8", "inverse-primary": "#e5c188", "primary-fixed": "#ffdea9", "on-tertiary-container": "#483a3a", "on-error": "#ffffff", "tertiary": "#6b5a5b", "on-primary-container": "#513a0c", "primary": "#755a2a", "on-surface": "#211a17", "surface-dim": "#e4d7d1", "tertiary-fixed-dim": "#d7c2c2", "inverse-surface": "#362f2b", "on-surface-variant": "#4d463a", "on-primary-fixed": "#271900", "surface": "#fff8f5", "inverse-on-surface": "#fceee8", "surface-container-high": "#f3e6df", "on-secondary": "#ffffff", "error-container": "#ffdad6", "surface-container-low": "#fff1ea", "surface-tint": "#755a2a", "on-primary-fixed-variant": "#5b4315", "surface-variant": "#ede0da", "on-tertiary-fixed-variant": "#524343", "on-primary": "#ffffff", "secondary-fixed-dim": "#e1bebf", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "2rem", "space-xs": "0.375rem", "margin": "3rem", "margin-mobile": "1.25rem", "space-md": "1.25rem", "space-lg": "2.25rem", "gutter-mobile": "1rem", "space-sm": "0.75rem", "space-xl": "3.5rem" }, "fontFamily": { "display-lg": [ "Playfair Display" ], "label-md": [ "Inter" ], "headline-md": [ "Playfair Display" ], "display-md-mobile": [ "Playfair Display" ], "body-reading": [ "Literata" ], "body-reading-mobile": [ "Literata" ], "display-lg-mobile": [ "Playfair Display" ], "label-lg": [ "Inter" ], "display-md": [ "Playfair Display" ], "label-caps": [ "Inter" ], "body-lg": [ "Literata" ], "headline-lg": [ "Playfair Display" ], "body-sm": [ "Literata" ], "body-md": [ "Literata" ], "headline-sm": [ "Playfair Display" ] }, "fontSize": { "display-lg": [ "56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" } ], "headline-md": [ "26px", { "lineHeight": "36px", "fontWeight": "500" } ], "display-md-mobile": [ "30px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-reading": [ "20px", { "lineHeight": "34px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "body-reading-mobile": [ "18px", { "lineHeight": "30px", "fontWeight": "400" } ], "display-lg-mobile": [ "36px", { "lineHeight": "46px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "display-md": [ "42px", { "lineHeight": "52px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-lg": [ "32px", { "lineHeight": "42px", "fontWeight": "500" } ], "body-sm": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "body-md": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "600" } ] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 24;font-size:22px;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(48,41,37,0.03)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="EliXR Monogram Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCbYDJ50StTC48S0iJnZxmNB1L43CVk54R7lx9jPnCXnlRZT5WbrPA7QOapR4smVMe5usG7W7HbUikSBiIgfZC4ePHVPWa3Hb5VIkGmOjj2q1Ceodx4IyRA4loOa30bDNrEaZ-JjlxL2Ak0dkVTKXKTMwp80NvT_iaHdhj1HtIM0c-7w2pbo1QGlVWkwcrNbmbl7yrWCU2g1Sl6GgxjQnOLC2xtD8elr1juy3H-WnI"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">EliXR</span><span class="hidden">Personal Archive</span></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">notifications</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgIGXrj8VKzxE1AX5GfS55gf5m3k2n2hb4fsGgthLF_iHpCs5l15IVJ-x6k3SVVN8v1YQInYzOiytRYCL5aa2j72981tH2Ls6FsWYh5ZNxvpOOXHu8t4QyqqhYjLrI5Zz5FpFEZSm0lPJnyi8inprshUeAg1X0nqkUoPI0hurezt_j4MzygKMiPK9JqxH8o_dc2p3LmuF7Sazm5l4ew0IKfgmgpFYseehuebBuE_s"></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full">
+<!-- Archive Intro Header -->
+<section class="px-margin-mobile pt-space-md pb-space-sm">
+<div class="flex items-center justify-between">
+<div class="space-y-0.5">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Personal Sanctuary</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Personal Archive</h1>
+</div>
+<button aria-label="Archive Settings" class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface-variant flex items-center justify-center shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary">tune</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs mt-2 text-on-surface-variant">
+<span class="font-label-md text-label-md text-on-surface-variant">34 Manuscripts</span>
+<span class="text-outline-variant font-serif">·</span>
+<span class="font-label-md text-label-md text-on-surface-variant">12 Published</span>
+<span class="text-outline-variant font-serif">·</span>
+<span class="font-label-md text-label-md text-on-surface-variant">88 Saved</span>
+</div>
+<!-- Editorial Quote / Sanctuary Ambience banner -->
+<div class="mt-space-md bg-surface-container-low p-space-md rounded-lg shadow-sm relative overflow-hidden">
+<div class="absolute -right-4 -bottom-6 opacity-10 pointer-events-none text-primary">
+<span class="material-symbols-outlined" style="font-size: 88px;">auto_stories</span>
+</div>
+<div class="flex items-start gap-space-sm relative z-10">
+<div class="w-1.5 h-10 bg-primary-container rounded-full shrink-0 mt-0.5"></div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface italic">
+            “One writes to taste life twice, in the moment and in retrospection.”
+          </p>
+<span class="font-label-caps text-label-caps text-outline tracking-wider block mt-1 uppercase">Anaïs Nin — Kyoto Journal Entry</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Segmented Tab Navigation -->
+<div class="sticky top-16 z-30 bg-surface/95 backdrop-blur-md px-margin-mobile pt-space-xs shadow-sm">
+<div class="flex items-center gap-space-md overflow-x-auto no-scrollbar scroll-smooth" id="archiveTabs">
+<button class="archive-tab-btn pb-space-xs relative whitespace-nowrap font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5" data-tab="drafts">
+<span>My Drafts</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-caps text-[10px]">14</span>
+<div class="tab-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-primary"></div>
+</button>
+<button class="archive-tab-btn pb-space-xs relative whitespace-nowrap font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5" data-tab="published">
+<span>Published</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-[10px]">12</span>
+<div class="tab-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-transparent"></div>
+</button>
+<button class="archive-tab-btn pb-space-xs relative whitespace-nowrap font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5" data-tab="saved">
+<span>Saved Reading</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-[10px]">88</span>
+<div class="tab-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-transparent"></div>
+</button>
+<button class="archive-tab-btn pb-space-xs relative whitespace-nowrap font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5" data-tab="folios">
+<span>Collections</span>
+<div class="tab-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-transparent"></div>
+</button>
+</div>
+</div>
+<!-- Search & Tactile Filter Bar -->
+<div class="px-margin-mobile pt-space-md pb-space-xs">
+<div class="relative flex items-center bg-surface-container-lowest rounded-lg p-2.5 shadow-sm">
+<span class="material-symbols-outlined text-outline ml-1 mr-2 text-[20px]">search</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline/70 focus:outline-none placeholder:italic" placeholder="Filter drafts by title, theme, or season..." type="text">
+<button aria-label="Audio dictation notes" class="p-1 rounded-full text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[19px]">mic</span>
+</button>
+</div>
+</div>
+<!-- Manuscripts Section (Kinfolk & Moleskine tactile layout) -->
+<section class="px-margin-mobile pt-space-sm space-y-space-md">
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-caps text-label-caps text-outline tracking-wider uppercase">Active Manuscripts</span>
+<button class="flex items-center gap-1 text-primary font-label-caps text-label-caps tracking-widest uppercase hover:underline">
+<span class="material-symbols-outlined text-[14px]">swap_vert</span>
+<span>Recents</span>
+</button>
+</div>
+<!-- Manuscript Card 1: The Geometry of Winter Light -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden transition-all active:scale-[0.99]">
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[13px] text-primary">lock</span>
+            Private Manuscript
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">rate_review</span>
+            3 reflections
+          </span>
+</div>
+<button aria-label="More manuscript options" class="text-outline hover:text-on-surface p-1">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+<!-- Card Title -->
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight mt-2 mb-1">
+        The Geometry of Winter Light in Copenhagen
+      </h2>
+<!-- Card Excerpt -->
+<p class="font-body-reading-mobile text-body-reading-mobile text-on-surface-variant line-clamp-2 italic mb-space-sm">
+        “The morning sun strikes Nyhavn not with warmth, but with the cold, deliberate geometry of polished amber...”
+      </p>
+<!-- Visual Preview Graphic Accent -->
+<div class="h-28 w-full rounded-lg overflow-hidden my-space-sm relative shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A quiet minimalist Danish interior in Copenhagen during winter dawn. Golden angled Nordic sun rays slice through a high mullioned window onto aged pale herringbone floorboards and a wooden writing desk with a leather notebook and fountain pen, warm taupe aesthetic, serene silence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaLfnn69ku-vitL_XwQuLjj_dScg29nnBzyILD0VZd-NM1gy5E9Hldj1j7PjkuGjEb1B3iJ95LkVjwlnL8PH4j0agDEH4hLDasQxXaT6l7NjvrXVL3CpMXRgiF4lDQxwuyX_-MFfamhUGAVg_RjYMowrtcu8G0E-X6XP_FIm8zgUqx2efw5xALeQaOCWqLrDAspAPj210djVdmBa73G4lpDYWAuU5eTchV8cYflck">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-on-tertiary">
+<span class="font-label-caps text-label-caps tracking-widest uppercase">Folio: Copenhagen Notebooks</span>
+<span class="font-label-caps text-label-caps">Draft v4.2</span>
+</div>
+</div>
+<!-- Metadata & Quick Actions -->
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant">
+<div class="space-y-0.5">
+<p class="font-label-md text-label-md text-on-surface-variant">
+            Personal Essay · In Progress · 1,140 words
+          </p>
+<p class="font-label-caps text-[10px] text-outline uppercase tracking-wider">
+            Edited today at 09:42 AM
+          </p>
+</div>
+<a class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm" data-path="writing-studio" href="#">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</a>
+</div>
+</article>
+<!-- Manuscript Card 2: The Anatomy of Departure -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative transition-all active:scale-[0.99]">
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[13px] text-primary">lock</span>
+          Private Manuscript
+        </span>
+<button aria-label="Manuscript options" class="text-outline hover:text-on-surface p-1">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight mt-1 mb-1">
+        The Anatomy of Departure
+      </h2>
+<p class="font-body-reading-mobile text-body-reading-mobile text-on-surface-variant line-clamp-2 italic mb-space-sm">
+        “We leave things behind in pieces: a folded ticket inside a coat pocket, an unfinished conversation beside the dock, the weight of saltwater on wool...”
+      </p>
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant">
+<div class="space-y-0.5">
+<p class="font-label-md text-label-md text-on-surface-variant">
+            Memoir Chapter · 3,420 words
+          </p>
+<p class="font-label-caps text-[10px] text-outline uppercase tracking-wider">
+            Edited May 10 · Mediterranean Epistles
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Audio readback" class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">headphones</span>
+</button>
+<a class="w-9 h-9 rounded-full bg-surface-container text-primary flex items-center justify-center shadow-sm" data-path="writing-studio" href="#">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Manuscript Card 3: Notes on Kyoto Rain -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative transition-all active:scale-[0.99]">
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[13px] text-primary">lock</span>
+            Private Manuscript
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container-high text-tertiary font-label-caps text-[10px] uppercase">
+            Haiku Cycle
+          </span>
+</div>
+<button aria-label="Manuscript options" class="text-outline hover:text-on-surface p-1">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight mt-1 mb-1">
+        Notes on Kyoto Rain
+      </h2>
+<p class="font-body-reading-mobile text-body-reading-mobile text-on-surface-variant line-clamp-2 italic mb-space-sm">
+        “The cedar shingles darken one by one under early afternoon drizzle, like ink staining rough washi paper in an attic workshop.”
+      </p>
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant">
+<div class="space-y-0.5">
+<p class="font-label-md text-label-md text-on-surface-variant">
+            Poetry Fragment · 310 words
+          </p>
+<p class="font-label-caps text-[10px] text-outline uppercase tracking-wider">
+            Edited May 8 · Stored Locally
+          </p>
+</div>
+<a class="w-9 h-9 rounded-full bg-surface-container text-primary flex items-center justify-center shadow-sm" data-path="writing-studio" href="#">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</a>
+</div>
+</article>
+</section>
+<!-- Curated Folios & Notebooks Carousel -->
+<section class="pt-space-lg">
+<div class="px-margin-mobile flex items-center justify-between mb-space-sm">
+<div class="space-y-0.5">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Bindings</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Curated Folios</h2>
+</div>
+<button class="font-label-caps text-label-caps text-primary uppercase tracking-wider flex items-center gap-0.5">
+<span>All Folios</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</button>
+</div>
+<!-- Folios Horizontal Strip -->
+<div class="flex items-center gap-space-md overflow-x-auto no-scrollbar px-margin-mobile pb-space-sm">
+<!-- Folder 1: Copenhagen Notebooks -->
+<div class="shrink-0 w-64 bg-surface-container-low rounded-xl p-space-md shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">folder_special</span>
+</div>
+<span class="px-2 py-0.5 bg-surface-container-lowest rounded font-label-caps text-[10px] text-on-surface-variant">
+            6 Essays
+          </span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Copenhagen Notebooks</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">
+            Nordic design, solitary harbors, winter light.
+          </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-outline">
+<span class="font-label-caps text-[10px] tracking-wider uppercase">Updated 2d ago</span>
+<span class="material-symbols-outlined text-[16px] text-primary">bookmark</span>
+</div>
+</div>
+<!-- Folder 2: Mediterranean Epistles -->
+<div class="shrink-0 w-64 bg-surface-container-low rounded-xl p-space-md shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest text-secondary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+</div>
+<span class="px-2 py-0.5 bg-surface-container-lowest rounded font-label-caps text-[10px] text-on-surface-variant">
+            4 Essays
+          </span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Mediterranean Epistles</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">
+            Aegean salt, epistolary fragments, sunlit limestone.
+          </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-outline">
+<span class="font-label-caps text-[10px] tracking-wider uppercase">Updated May 10</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">bookmark</span>
+</div>
+</div>
+<!-- Folder 3: Add new Folio -->
+<div class="shrink-0 w-44 bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col items-center justify-center text-center">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-[20px]">create_new_folder</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">New Folio</span>
+<span class="font-label-caps text-[10px] text-outline uppercase mt-1 tracking-wider">Organize archive</span>
+</div>
+</div>
+</section>
+<!-- Published Work Preview Section -->
+<section class="px-margin-mobile pt-space-lg pb-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="space-y-0.5">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Print &amp; Circulation</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Published Works</h2>
+</div>
+<button class="font-label-caps text-label-caps text-primary uppercase tracking-wider">
+        View All (12)
+      </button>
+</div>
+<div class="space-y-space-sm">
+<!-- Published 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span class="font-label-caps text-[11px] tracking-wider uppercase">EliXR Review · Issue 41</span>
+</div>
+<span class="font-label-caps text-[10px] text-outline uppercase">Autumn 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Architecture of Solitude</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 italic">
+          “Monasteries, lighthouses, and the modern writer's quiet desk.”
+        </p>
+<!-- Metric highlights -->
+<div class="flex items-center gap-space-md pt-space-xs text-outline">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">visibility</span>
+<span class="font-label-md text-label-md text-on-surface">1,840 reads</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">stylus_note</span>
+<span class="font-label-md text-label-md text-on-surface">94 highlights</span>
+</div>
+<div class="flex items-center gap-1 ml-auto">
+<button aria-label="Share published essay" class="p-1 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-[17px]">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Published 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span class="font-label-caps text-[11px] tracking-wider uppercase">EliXR Review · Issue 39</span>
+</div>
+<span class="font-label-caps text-[10px] text-outline uppercase">Spring 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Letter to a Young Essayist</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 italic">
+          “Advice on patience, typography, and discarding the unnecessary ornament.”
+        </p>
+<!-- Metric highlights -->
+<div class="flex items-center gap-space-md pt-space-xs text-outline">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">visibility</span>
+<span class="font-label-md text-label-md text-on-surface">3,120 reads</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">stylus_note</span>
+<span class="font-label-md text-label-md text-on-surface">186 highlights</span>
+</div>
+<div class="flex items-center gap-1 ml-auto">
+<button aria-label="Share published essay" class="p-1 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-[17px]">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Storage & Sync Sanctuary Footer -->
+<section class="px-margin-mobile pt-space-xs pb-space-lg">
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">cloud_done</span>
+</div>
+<div>
+<span class="font-headline-sm text-[16px] text-on-surface block leading-tight">Archive Encrypted &amp; Synced</span>
+<span class="font-body-sm text-[13px] text-on-surface-variant">Private end-to-end parchment vault</span>
+</div>
+</div>
+<button class="font-label-caps text-label-caps text-primary uppercase font-semibold">
+        Manage
+      </button>
+</div>
+</section>
+</div>
+<script>
+  // Tab Switcher Interaction
+  document.querySelectorAll('.archive-tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.archive-tab-btn').forEach(b => {
+        b.classList.remove('text-on-surface', 'font-semibold');
+        b.classList.add('text-on-surface-variant');
+        const ind = b.querySelector('.tab-indicator');
+        if (ind) {
+          ind.classList.remove('bg-primary');
+          ind.classList.add('bg-transparent');
+        }
+      });
+      btn.classList.add('text-on-surface', 'font-semibold');
+      btn.classList.remove('text-on-surface-variant');
+      const activeIndicator = btn.querySelector('.tab-indicator');
+      if (activeIndicator) {
+        activeIndicator.classList.remove('bg-transparent');
+        activeIndicator.classList.add('bg-primary');
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_24px_rgba(48,41,37,0.05)]" data-active-classes="text-primary font-medium"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors gap-0.5" data-path="reading-sanctuary" href="#"><span class="material-symbols-outlined">history_edu</span><span class="font-label-caps text-label-caps uppercase">Sanctuary</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors gap-0.5" data-path="curated-discovery" href="#"><span class="material-symbols-outlined">explore</span><span class="font-label-caps text-label-caps uppercase">Discover</span></a><a class="flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-low text-primary shadow-[0_2px_8px_rgba(117,90,42,0.12)] hover:bg-surface-container transition-all -translate-y-1" data-path="writing-studio" href="#"><span class="material-symbols-outlined">edit_note</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-12 transition-colors gap-0.5 text-primary font-medium" data-path="personal-archive" href="#"><span class="material-symbols-outlined">local_library</span><span class="font-label-caps text-label-caps uppercase">Archive</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors gap-0.5" data-path="author-folio" href="#"><span class="material-symbols-outlined">account_circle</span><span class="font-label-caps text-label-caps uppercase">Folio</span></a></div></nav>
+
+</body></html>

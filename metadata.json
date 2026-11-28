@@ -1,0 +1,8 @@
+{
+  "name": "EliXR — Literary Sanctuary & Writing Studio",
+  "description": "An intimate digital sanctuary where personal essays, quiet reflections, and curated literature are cultivated with deliberate care and an intelligent writing mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

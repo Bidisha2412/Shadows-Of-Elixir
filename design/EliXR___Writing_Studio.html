@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="h-full bg-surface" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#594042", "outline-variant": "#d1c5b6", "primary-container": "#c5a46d", "secondary-fixed": "#fedadb", "tertiary-fixed": "#f4dddd", "primary-fixed-dim": "#e5c188", "on-tertiary-fixed": "#241919", "outline": "#7f7669", "surface-container": "#f9ebe5", "error": "#ba1a1a", "on-secondary-fixed": "#2a1617", "surface-bright": "#fff8f5", "secondary": "#725859", "surface-container-highest": "#ede0da", "background": "#fff8f5", "tertiary-container": "#b8a4a4", "on-tertiary": "#ffffff", "on-background": "#211a17", "on-secondary-container": "#775c5d", "secondary-container": "#fbd7d8", "inverse-primary": "#e5c188", "primary-fixed": "#ffdea9", "on-tertiary-container": "#483a3a", "on-error": "#ffffff", "tertiary": "#6b5a5b", "on-primary-container": "#513a0c", "primary": "#755a2a", "on-surface": "#211a17", "surface-dim": "#e4d7d1", "tertiary-fixed-dim": "#d7c2c2", "inverse-surface": "#362f2b", "on-surface-variant": "#4d463a", "on-primary-fixed": "#271900", "surface": "#fff8f5", "inverse-on-surface": "#fceee8", "surface-container-high": "#f3e6df", "on-secondary": "#ffffff", "error-container": "#ffdad6", "surface-container-low": "#fff1ea", "surface-tint": "#755a2a", "on-primary-fixed-variant": "#5b4315", "surface-variant": "#ede0da", "on-tertiary-fixed-variant": "#524343", "on-primary": "#ffffff", "secondary-fixed-dim": "#e1bebf", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "2rem", "space-xs": "0.375rem", "margin": "3rem", "margin-mobile": "1.25rem", "space-md": "1.25rem", "space-lg": "2.25rem", "gutter-mobile": "1rem", "space-sm": "0.75rem", "space-xl": "3.5rem" }, "fontFamily": { "display-lg": [ "Playfair Display" ], "label-md": [ "Inter" ], "headline-md": [ "Playfair Display" ], "display-md-mobile": [ "Playfair Display" ], "body-reading": [ "Literata" ], "body-reading-mobile": [ "Literata" ], "display-lg-mobile": [ "Playfair Display" ], "label-lg": [ "Inter" ], "display-md": [ "Playfair Display" ], "label-caps": [ "Inter" ], "body-lg": [ "Literata" ], "headline-lg": [ "Playfair Display" ], "body-sm": [ "Literata" ], "body-md": [ "Literata" ], "headline-sm": [ "Playfair Display" ] }, "fontSize": { "display-lg": [ "56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" } ], "headline-md": [ "26px", { "lineHeight": "36px", "fontWeight": "500" } ], "display-md-mobile": [ "30px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-reading": [ "20px", { "lineHeight": "34px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "body-reading-mobile": [ "18px", { "lineHeight": "30px", "fontWeight": "400" } ], "display-lg-mobile": [ "36px", { "lineHeight": "46px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "display-md": [ "42px", { "lineHeight": "52px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-lg": [ "32px", { "lineHeight": "42px", "fontWeight": "500" } ], "body-sm": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "body-md": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "600" } ] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 24;font-size:22px;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(48,41,37,0.03)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors" onclick="history.back()"><span class="material-symbols-outlined">arrow_back_ios_new</span></button><img alt="EliXR Monogram Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD3gX56Ic5R2S7pA6uAUmkb3jWhZoKLOcANLf-jx7vf8S4dTPQvdYjrw9Bvb6eqrmYNbD86ATfegRf2JeNQwc_L6f5DROrHtLYDcDKxNyJGOa3CvQO6ffIXphIZ00aTpsVf-CnYbjjUuODPFZFY5TFoy3SJJ-JvuanDIS2MorZ23p6v0zHpAB3Ug_H2YXISCf2u9ETIXf4S_bqNWRcRWUhMd_6N-MS2KJxqtwafSE0"/><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Studio Focus Mode</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Bookmarks or options" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">bookmark_border</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgIGXrj8VKzxE1AX5GfS55gf5m3k2n2hb4fsGgthLF_iHpCs5l15IVJ-x6k3SVVN8v1YQInYzOiytRYCL5aa2j72981tH2Ls6FsWYh5ZNxvpOOXHu8t4QyqqhYjLrI5Zz5FpFEZSm0lPJnyi8inprshUeAg1X0nqkUoPI0hurezt_j4MzygKMiPK9JqxH8o_dc2p3LmuF7Sazm5l4ew0IKfgmgpFYseehuebBuE_s"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full relative min-w-0 pb-24">
+<!-- Subtle Status & Editorial Action Sub-bar -->
+<section class="w-full px-margin-mobile pt-3 pb-3 flex items-center justify-between bg-surface-container-lowest/60 backdrop-blur-md sticky top-0 z-30">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="w-2 h-2 rounded-full bg-primary/70 animate-pulse"></span>
+<p class="font-label-caps text-label-caps text-on-surface-variant truncate uppercase tracking-widest">
+        Autosaved · <span class="font-semibold text-primary" id="word-count-badge">1,140</span> words
+      </p>
+</div>
+<div class="flex items-center gap-2">
+<!-- AI Mentor Pill -->
+<button aria-label="Open AI Craft Mentor" class="h-8 px-3 rounded-full bg-surface-container-high text-on-surface-variant flex items-center gap-1.5 hover:bg-primary-container/20 transition-all active:scale-95" id="open-mentor-btn">
+<span class="material-symbols-outlined text-primary text-[17px]">auto_awesome</span>
+<span class="font-label-caps text-label-caps font-semibold text-on-surface">Mentor</span>
+<span class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-primary text-on-primary text-[10px] font-bold">3</span>
+</button>
+<!-- Publish Action -->
+<button class="h-8 px-3.5 rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md flex items-center gap-1 hover:bg-on-surface transition-all shadow-sm active:scale-95" id="publish-flow-btn">
+<span>Publish</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Editorial Canvas Area -->
+<article class="w-full max-w-[680px] mx-auto px-margin-mobile pt-6 flex flex-col min-w-0">
+<!-- Meta Byline Header -->
+<div class="flex flex-wrap items-center gap-2 pb-3 text-outline">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary">Wednesday, May 14</span>
+<span class="text-[10px] opacity-40">•</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-outline">Personal Essay</span>
+<span class="text-[10px] opacity-40">•</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-primary">Estimated 5 Min Read</span>
+</div>
+<!-- Title Entry Area -->
+<div class="w-full pb-4 pt-1">
+<input aria-label="Essay Title" class="w-full bg-transparent font-display-md-mobile text-display-md-mobile text-on-surface focus:outline-none placeholder:italic placeholder:text-outline-variant font-medium tracking-tight" id="essay-title" placeholder="Name your reflection..." type="text" value="The Geometry of Winter Light in Copenhagen"/>
+</div>
+<!-- Monogram Artisan Accent Rule -->
+<div class="w-full flex items-center gap-3 py-3 mb-4 opacity-75">
+<div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-primary-container to-transparent"></div>
+<div class="w-5 h-5 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[13px]">history_edu</span>
+</div>
+<div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-primary-container to-transparent"></div>
+</div>
+<!-- Editorial Reading & Composing Canvas -->
+<div class="w-full flex flex-col gap-6 font-body-reading-mobile text-body-reading-mobile text-on-surface leading-[1.85] tracking-normal select-text">
+<!-- Paragraph 1 with Inline Mentor Reflection Anchor -->
+<p class="relative">
+        The morning began with an unexpected slant of amber across the bleached ash floorboards. 
+        <span class="bg-primary-fixed/40 text-on-surface px-1 py-0.5 rounded cursor-pointer relative group transition-colors duration-200" id="annotated-phrase">
+          In Copenhagen, light does not simply enter a room; it negotiates with the fog, filtering through leaded glass until every surface acquires a quiet, muted luminescence.
+          <span class="inline-flex items-center align-middle ml-1 text-primary">
+<span class="material-symbols-outlined text-[15px] animate-pulse">stylus_note</span>
+</span>
+</span>
+</p>
+<!-- Active Craft Reflection Bubble / Annotation Card -->
+<aside class="relative my-2 p-space-md rounded-xl bg-surface-container-low shadow-sm transition-all duration-300" id="reflection-card">
+<div class="flex items-start justify-between gap-3 pb-2">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[14px]">psychology_alt</span>
+</div>
+<span class="font-label-caps text-label-caps uppercase text-primary font-semibold">Craft Note · Sensory Cadence</span>
+</div>
+<button aria-label="Dismiss note" class="text-outline-variant hover:text-on-surface transition-colors" id="dismiss-reflection">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic pl-8 pb-3">
+          “Notice how ‘negotiates with the fog’ grants intentional volition to the season. The sensory texture feels grounded and architectural.”
+        </p>
+<div class="flex items-center justify-between pl-8 pt-2">
+<span class="font-label-caps text-label-caps text-outline">3 mentor perspectives</span>
+<div class="flex items-center gap-2">
+<button class="font-label-md text-label-md px-3 py-1 rounded bg-surface-container-highest text-on-surface hover:bg-primary-container/30 transition-colors">
+              Compare variations
+            </button>
+</div>
+</div>
+</aside>
+<!-- Paragraph 2 -->
+<p>
+        I had come here to write about silence, but the apartment had its own vocabulary of creaks, copper pipes humming in the walls, and the distant, measured cadence of bicycles cutting through slush in the courtyard below. Each sound became a measure of presence rather than intrusion.
+      </p>
+<!-- Visual Sensory Photo Placekeeper -->
+<figure class="w-full my-4 rounded-xl overflow-hidden shadow-sm bg-surface-container-high">
+<img class="w-full h-56 object-cover" data-alt="A quiet interior in Copenhagen during winter twilight, featuring pale ash wood floors, sheer linen drapes filtering soft amber Nordic light, a vintage wooden writing desk with a brass fountain pen, an open notebook with handwritten notes, and an espresso ceramic cup emitting soft steam, in warm editorial tones with deep espresso shadows and cream highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8H7ztPLH1d_JlNOsBEZA3LxYHojesIsamNtxNGfQjnNKDLyCq7j3hhAf6mwUfxGHn-rbTHXj8le3iXmT8rXNylw26DtqY2-JCAXrpdzMbAgI2Na3KD8RGzE6bQNx8EggkrQWLn7Vjm4EvmqwoZ-IkuCe7UL0aRx7ZYQ-hhl6CxCb27pxFojA8-Dk6oC04r8hIyb8qwtxQ2iyOj4c1LPYhm9TBDnrJynX9u9VhFj4"/>
+<figcaption class="p-3 bg-surface-container text-center font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">
+          Plate I — The Slant of Amber at Strandgade 14
+        </figcaption>
+</figure>
+<!-- Paragraph 3 -->
+<p>
+        To surrender to the journal is to admit that time possesses grain. You run your thumb along the edge of the cotton rag page, feeling the deckle edge, wondering if the thought was ever truly yours or merely the resonance of the room demanding transcription.
+      </p>
+<!-- Pull Quote Module -->
+<div class="w-full my-6 py-6 px-4 text-center bg-surface-container-lowest rounded-xl">
+<p class="font-headline-sm text-headline-sm italic text-on-surface leading-snug">
+          “We do not invent the hour; we merely grant it ink and an open window.”
+        </p>
+<div class="mt-3 flex items-center justify-center gap-2">
+<span class="h-0.5 w-6 bg-primary-container"></span>
+<span class="font-label-caps text-label-caps uppercase text-outline">From the Copenhagen Fieldnotes</span>
+<span class="h-0.5 w-6 bg-primary-container"></span>
+</div>
+</div>
+<!-- Editable Living Workspace Area -->
+<div aria-multiline="true" class="w-full min-h-[140px] focus:outline-none placeholder:text-outline-variant font-body-reading-mobile text-body-reading-mobile text-on-surface leading-[1.85]" contenteditable="true" id="active-editor" role="textbox">There is something inherently restorative in writing without the urge to persuade. The pen captures the pause before the kettle boils, the weight of wool against winter skin...</div>
+</div>
+</article>
+<!-- Ambient Inspiration & Journal Progress Strip -->
+<section class="w-full max-w-[680px] mx-auto px-margin-mobile mt-8 mb-6">
+<div class="w-full p-4 rounded-xl bg-surface-container flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shadow-xs">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Journal Milestone</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Daily craft goal: 76% achieved</span>
+</div>
+</div>
+<div class="w-24 bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 76%"></div>
+</div>
+</div>
+</section>
+<!-- Floating Writing Studio Craft Toolbar (Bottom Elevated Island) -->
+<div class="fixed bottom-4 left-0 right-0 z-40 px-margin-mobile pointer-events-none flex justify-center">
+<div class="pointer-events-auto w-full max-w-[620px] rounded-2xl bg-surface-container-lowest/95 backdrop-blur-xl shadow-xl p-2 flex flex-col gap-2 transition-all duration-300">
+<!-- Upper Toolbar: Formatting Controls -->
+<div class="flex items-center justify-between px-2 pt-1 pb-1">
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center font-display-md text-[14px] text-on-surface hover:bg-surface-container transition-colors" id="fmt-serif" title="Serif Header">
+            H1
+          </button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center font-display-md text-[12px] text-on-surface-variant hover:bg-surface-container transition-colors" id="fmt-h2" title="Section Header">
+            H2
+          </button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center font-display-md italic text-[15px] text-on-surface-variant hover:bg-surface-container transition-colors" id="fmt-italic" title="Italicize">
+            I
+          </button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" id="fmt-quote" title="Pull Quote">
+<span class="material-symbols-outlined text-[17px]">format_quote</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" id="fmt-list" title="Marginal Note">
+<span class="material-symbols-outlined text-[17px]">edit_note</span>
+</button>
+</div>
+<!-- Privacy Status Toggle Chip -->
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant text-[11px] font-label-caps transition-colors hover:bg-surface-container-high" id="privacy-pill">
+<span class="material-symbols-outlined text-[13px] text-secondary">lock</span>
+<span id="privacy-label">Private Draft</span>
+</button>
+</div>
+<!-- Lower Toolbar: Telemetry & Mentor Callout -->
+<div class="flex items-center justify-between px-2 pt-1 border-t border-surface-container-high/60">
+<!-- Word count & Reading Velocity -->
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[15px]">schedule</span>
+<span class="font-label-caps text-label-caps tracking-wider text-on-surface-variant">1,140 words · 4m read</span>
+</div>
+<!-- Prompt Mentor CTA Pill -->
+<button class="px-3 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold flex items-center gap-1.5 shadow-sm hover:opacity-95 active:scale-95 transition-all" id="prompt-mentor-trigger">
+<span class="material-symbols-outlined text-[16px]">draw</span>
+<span>Consult Mentor</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Interactive Slide-up AI Mentor Dialog Sheet (Hidden by Default) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-xs flex flex-col justify-end hidden opacity-0 transition-opacity duration-300" id="mentor-drawer">
+<div class="w-full max-w-[680px] mx-auto bg-surface rounded-t-3xl p-margin-mobile shadow-2xl flex flex-col max-h-[707px] overflow-y-auto transform translate-y-full transition-transform duration-300" id="mentor-drawer-card">
+<!-- Sheet Handle -->
+<div class="w-12 h-1 rounded-full bg-outline-variant mx-auto mb-4"></div>
+<!-- Sheet Header -->
+<div class="flex items-center justify-between pb-4">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined text-[18px]">neurology</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">EliXR Literary Mentor</h2>
+<p class="font-label-caps text-label-caps text-secondary uppercase">Personal Essayist Companion</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant" id="close-mentor-sheet">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Mentor Recommendations List -->
+<div class="flex flex-col gap-3 pt-2">
+<div class="p-3.5 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-primary font-bold">1. Atmosphere &amp; Rhythm</span>
+<span class="font-label-caps text-label-caps text-outline">Paragraph 1</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+            The passage shifts from observation to introspection smoothly. Consider allowing the pause after ‘bleached ash floorboards’ to linger before introducing the fog.
+          </p>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-primary font-bold">2. Metaphor Polish</span>
+<span class="font-label-caps text-label-caps text-outline">Paragraph 2</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+            “Vocabulary of creaks” resonates. You could anchor this auditory motif by naming the type of metal in the radiators or the precise cadence of the bicycles.
+          </p>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-high/60 flex items-center justify-between gap-3 mt-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Would you like a suggested opening epigraph?</span>
+<button class="px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-on-primary-container transition-colors" id="accept-suggestion-btn">
+            Generate Epigraph
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initWritingStudio() {
+    const activeEditor = document.getElementById('active-editor');
+    const wordCountBadge = document.getElementById('word-count-badge');
+    const annotatedPhrase = document.getElementById('annotated-phrase');
+    const reflectionCard = document.getElementById('reflection-card');
+    const dismissReflection = document.getElementById('dismiss-reflection');
+    const openMentorBtn = document.getElementById('open-mentor-btn');
+    const promptMentorTrigger = document.getElementById('prompt-mentor-trigger');
+    const mentorDrawer = document.getElementById('mentor-drawer');
+    const mentorDrawerCard = document.getElementById('mentor-drawer-card');
+    const closeMentorSheet = document.getElementById('close-mentor-sheet');
+    const privacyPill = document.getElementById('privacy-pill');
+    const privacyLabel = document.getElementById('privacy-label');
+
+    // Dynamic Word Count Calculator
+    function updateWordCount() {
+      const fullText = (document.querySelector('article') ? document.querySelector('article').innerText : '') || '';
+      const words = fullText.trim().split(/\s+/).filter(Boolean).length;
+      if (wordCountBadge) wordCountBadge.textContent = words.toLocaleString();
+    }
+
+    if (activeEditor) {
+      activeEditor.addEventListener('input', updateWordCount);
+    }
+
+    // Toggle reflection card on annotated sentence click
+    if (annotatedPhrase && reflectionCard) {
+      annotatedPhrase.addEventListener('click', () => {
+        reflectionCard.classList.remove('hidden');
+        reflectionCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+
+    if (dismissReflection && reflectionCard) {
+      dismissReflection.addEventListener('click', () => {
+        reflectionCard.classList.add('hidden');
+      });
+    }
+
+    // Drawer Controls
+    function openMentor() {
+      if (!mentorDrawer || !mentorDrawerCard) return;
+      mentorDrawer.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        mentorDrawer.classList.remove('opacity-0');
+        mentorDrawerCard.classList.remove('translate-y-full');
+      });
+    }
+
+    function closeMentor() {
+      if (!mentorDrawer || !mentorDrawerCard) return;
+      mentorDrawer.classList.add('opacity-0');
+      mentorDrawerCard.classList.add('translate-y-full');
+      setTimeout(() => {
+        mentorDrawer.classList.add('hidden');
+      }, 300);
+    }
+
+    if (openMentorBtn) openMentorBtn.addEventListener('click', openMentor);
+    if (promptMentorTrigger) promptMentorTrigger.addEventListener('click', openMentor);
+    if (closeMentorSheet) closeMentorSheet.addEventListener('click', closeMentor);
+
+    if (mentorDrawer) {
+      mentorDrawer.addEventListener('click', (e) => {
+        if (e.target === mentorDrawer) closeMentor();
+      });
+    }
+
+    // Privacy State Cycle
+    const privacyStates = [
+      { text: 'Private Draft', icon: 'lock' },
+      { text: 'Shared with Mentor', icon: 'auto_awesome' },
+      { text: 'Ready for Review', icon: 'done_all' }
+    ];
+    let currentStateIdx = 0;
+
+    if (privacyPill && privacyLabel) {
+      privacyPill.addEventListener('click', () => {
+        currentStateIdx = (currentStateIdx + 1) % privacyStates.length;
+        const current = privacyStates[currentStateIdx];
+        privacyLabel.textContent = current.text;
+        const iconSpan = privacyPill.querySelector('.material-symbols-outlined');
+        if (iconSpan) iconSpan.textContent = current.icon;
+      });
+    }
+  })();
+</script></main></body></html>

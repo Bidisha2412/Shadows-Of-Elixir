@@ -1,0 +1,311 @@
+<!DOCTYPE html><html class="h-full bg-surface" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#594042", "outline-variant": "#d1c5b6", "primary-container": "#c5a46d", "secondary-fixed": "#fedadb", "tertiary-fixed": "#f4dddd", "primary-fixed-dim": "#e5c188", "on-tertiary-fixed": "#241919", "outline": "#7f7669", "surface-container": "#f9ebe5", "error": "#ba1a1a", "on-secondary-fixed": "#2a1617", "surface-bright": "#fff8f5", "secondary": "#725859", "surface-container-highest": "#ede0da", "background": "#fff8f5", "tertiary-container": "#b8a4a4", "on-tertiary": "#ffffff", "on-background": "#211a17", "on-secondary-container": "#775c5d", "secondary-container": "#fbd7d8", "inverse-primary": "#e5c188", "primary-fixed": "#ffdea9", "on-tertiary-container": "#483a3a", "on-error": "#ffffff", "tertiary": "#6b5a5b", "on-primary-container": "#513a0c", "primary": "#755a2a", "on-surface": "#211a17", "surface-dim": "#e4d7d1", "tertiary-fixed-dim": "#d7c2c2", "inverse-surface": "#362f2b", "on-surface-variant": "#4d463a", "on-primary-fixed": "#271900", "surface": "#fff8f5", "inverse-on-surface": "#fceee8", "surface-container-high": "#f3e6df", "on-secondary": "#ffffff", "error-container": "#ffdad6", "surface-container-low": "#fff1ea", "surface-tint": "#755a2a", "on-primary-fixed-variant": "#5b4315", "surface-variant": "#ede0da", "on-tertiary-fixed-variant": "#524343", "on-primary": "#ffffff", "secondary-fixed-dim": "#e1bebf", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "2rem", "space-xs": "0.375rem", "margin": "3rem", "margin-mobile": "1.25rem", "space-md": "1.25rem", "space-lg": "2.25rem", "gutter-mobile": "1rem", "space-sm": "0.75rem", "space-xl": "3.5rem" }, "fontFamily": { "display-lg": [ "Playfair Display" ], "label-md": [ "Inter" ], "headline-md": [ "Playfair Display" ], "display-md-mobile": [ "Playfair Display" ], "body-reading": [ "Literata" ], "body-reading-mobile": [ "Literata" ], "display-lg-mobile": [ "Playfair Display" ], "label-lg": [ "Inter" ], "display-md": [ "Playfair Display" ], "label-caps": [ "Inter" ], "body-lg": [ "Literata" ], "headline-lg": [ "Playfair Display" ], "body-sm": [ "Literata" ], "body-md": [ "Literata" ], "headline-sm": [ "Playfair Display" ] }, "fontSize": { "display-lg": [ "56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" } ], "headline-md": [ "26px", { "lineHeight": "36px", "fontWeight": "500" } ], "display-md-mobile": [ "30px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-reading": [ "20px", { "lineHeight": "34px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "body-reading-mobile": [ "18px", { "lineHeight": "30px", "fontWeight": "400" } ], "display-lg-mobile": [ "36px", { "lineHeight": "46px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "display-md": [ "42px", { "lineHeight": "52px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-lg": [ "32px", { "lineHeight": "42px", "fontWeight": "500" } ], "body-sm": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "body-md": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "600" } ] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 24;font-size:22px;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(48,41,37,0.03)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="EliXR Monogram Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCbYDJ50StTC48S0iJnZxmNB1L43CVk54R7lx9jPnCXnlRZT5WbrPA7QOapR4smVMe5usG7W7HbUikSBiIgfZC4ePHVPWa3Hb5VIkGmOjj2q1Ceodx4IyRA4loOa30bDNrEaZ-JjlxL2Ak0dkVTKXKTMwp80NvT_iaHdhj1HtIM0c-7w2pbo1QGlVWkwcrNbmbl7yrWCU2g1Sl6GgxjQnOLC2xtD8elr1juy3H-WnI"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">EliXR</span><span class="hidden">Curated Discovery</span></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">notifications</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgIGXrj8VKzxE1AX5GfS55gf5m3k2n2hb4fsGgthLF_iHpCs5l15IVJ-x6k3SVVN8v1YQInYzOiytRYCL5aa2j72981tH2Ls6FsWYh5ZNxvpOOXHu8t4QyqqhYjLrI5Zz5FpFEZSm0lPJnyi8inprshUeAg1X0nqkUoPI0hurezt_j4MzygKMiPK9JqxH8o_dc2p3LmuF7Sazm5l4ew0IKfgmgpFYseehuebBuE_s"></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full">
+<!-- Search & Editorial Orientation Section -->
+<section class="px-margin-mobile pt-4 pb-2">
+<div class="flex items-baseline justify-between mb-3">
+<div>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase block mb-1">Quarterly Edition · Autumn MMXXIV</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Curated Discovery</h1>
+</div>
+<button aria-label="Reading Index and Indexing" class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+<!-- Understated Search Bar with artisanal framing -->
+<div class="relative w-full">
+<div class="flex items-center w-full bg-surface-container-lowest rounded-lg shadow-sm px-3.5 py-3">
+<span class="material-symbols-outlined text-outline mr-2.5 text-[20px]">search</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline placeholder:italic focus:outline-none" placeholder="Search essays, poetry, authors, or literary themes..." type="text">
+<button aria-label="Voice dictation" class="flex items-center text-outline-variant hover:text-primary transition-colors pl-2">
+<span class="material-symbols-outlined text-[18px]">mic</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Category Filter Pills (Horizontal Scroll with tactile feedback) -->
+<section class="w-full pt-3 pb-4">
+<div class="flex items-center gap-2 overflow-x-auto px-margin-mobile no-scrollbar" id="categoryScroll">
+<button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-inverse-surface text-inverse-on-surface font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all">
+        All Curations
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all">
+        Personal Essays
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all">
+        Literary Fiction
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all">
+        Poetry &amp; Prose
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all">
+        Cultural Critique
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all">
+        The Craft of Writing
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all">
+        Philosophy of Mind
+      </button>
+</div>
+</section>
+<!-- Featured Curated Anthology (Hero Banner Card) -->
+<section class="px-margin-mobile py-2">
+<div class="relative w-full rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<!-- Image Backdrop with soft vignette -->
+<div class="relative w-full h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A tranquil Japanese tea room with morning sunlight streaming through traditional shoji screens, casting geometric shadows across natural tatami mat floors, evoking the serene aesthetic concept of Ma, negative space, warm espresso, cream, and subtle gold tones, photographic, editorial composition, 35mm film." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFi35IN5G5V-7WPg3JNLQFSbjqtDkBry-WCg99gCr2Y9mRdz9IUZyMDQ80-r4MxgrKB28M8WgyohFOgK__3LThfqzPk07nwDUmqIsinHAJEPkPbG6mrcx3-YjR9bGumjPqpIUrmraoGO5oIjK2aZw4Jc89MXtFIWuLht41wpYRZ6VQ-6kevsD8UPcB7vhKCtcP5nVVt6meNa48091QekvXRiR7HUCBkt2qRkfmjfI">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md px-2.5 py-1 rounded-lg">
+<span class="font-label-caps text-label-caps text-inverse-on-surface uppercase tracking-widest text-[10px]">Editor's Folio · Issue 12</span>
+</div>
+</div>
+<!-- Anthology Narrative Content -->
+<div class="p-space-md -mt-10 relative z-10">
+<div class="flex items-center gap-2 mb-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Anthology Showcase</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight mb-2">
+          Volume 12: The Japanese Art of Ma (Negative Space)
+        </h2>
+<p class="font-body-reading-mobile text-body-reading-mobile text-on-surface-variant mb-4 leading-relaxed">
+          Six essays exploring how intentional pause, silence, and typographic restraint elevate modern narrative power.
+        </p>
+<!-- Metadata & Interaction Row -->
+<div class="flex items-center justify-between pt-3 bg-surface-container-low/40 rounded-lg p-3">
+<div class="flex items-center gap-3">
+<div class="flex -space-x-2">
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center text-[10px] font-medium font-label-md">EN</span>
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center text-[10px] font-medium font-label-md">KM</span>
+<span class="w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center text-[9px] font-medium font-label-md">+4</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">6 Contemplations</span>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-inverse-surface text-inverse-on-surface rounded-lg font-label-caps text-label-caps tracking-wider uppercase hover:bg-primary transition-colors">
+<span>Open Folio</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Essays & Stories -->
+<section class="px-margin-mobile pt-6 pb-2">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">auto_stories</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Trending Contemplations</h3>
+</div>
+<a class="font-label-caps text-label-caps text-primary tracking-wider uppercase hover:underline" href="#">Full Archive</a>
+</div>
+<div class="flex flex-col gap-3.5">
+<!-- Story 1 -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex gap-3.5 items-start">
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2 mb-1.5">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Arthur Pendelton</span>
+<span class="text-outline-variant text-[10px]">✦</span>
+<span class="font-label-caps text-label-caps text-outline-variant">6 min read</span>
+</div>
+<h4 class="font-headline-sm text-[18px] leading-snug text-on-surface mb-2 tracking-tight">
+              Why We Return to Hand-Bound Notebooks in a Digital Century
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-3">
+              The visceral resistance of cotton-rag paper offers a sanctuary against algorithmic anxiety and transient thought.
+            </p>
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 font-label-caps text-label-caps text-primary bg-surface-container-low px-2 py-0.5 rounded-lg">
+<span class="material-symbols-outlined text-[14px]">edit_note</span>
+                240 highlights
+              </span>
+<button aria-label="Bookmark story" class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors rounded-full">
+<span class="material-symbols-outlined text-[20px]">bookmark_add</span>
+</button>
+</div>
+</div>
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close up photograph of an artisanal linen notebook bound with visible linen stitch resting on an oak desk beside a bottle of sepia fountain pen ink, soft chiaroscuro daylight, muted earth tones, literary and reflective." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABhdoL2-FoAdReVbo74VCc0ROD-j1p5kyLqdBpbMCvUTFqwDNvOiBWvfbErOyqvLcjPb9i_kMgM6u-__GPY7uBTydBLCpHMqxIEtxbOox1gjkfTeDwXyGMc8bozlSvbqyq8OTGGjBGmLk4tL_RLxLZgI1tI6q84wQiCfzSHBCb_PQtYV0x-ZMYntAOltFxb2VgvD6MKEBaRzu_XiHiB7EiLmbBR2Uta_ot3Cxu7ts">
+</div>
+</div>
+</article>
+<!-- Story 2 -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex gap-3.5 items-start">
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2 mb-1.5">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Camille Moreau</span>
+<span class="text-outline-variant text-[10px]">✦</span>
+<span class="font-label-caps text-label-caps text-secondary font-semibold">Staff Pick</span>
+</div>
+<h4 class="font-headline-sm text-[18px] leading-snug text-on-surface mb-2 tracking-tight">
+              The Language of Scent: Writing What Cannot Be Photographed
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-3">
+              Olfactory metaphors resist digital reproduction, creating an intimate communion between prose and olfactory memory.
+            </p>
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline">10 min read · Essay</span>
+<button aria-label="Bookmark story" class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors rounded-full">
+<span class="material-symbols-outlined text-[20px]">bookmark_add</span>
+</button>
+</div>
+</div>
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Delicate still life with vintage French amber glass perfume flask, dried botanical herbs, and handwritten letter on deckle edged parchment, warm golden lighting, poetic and tactile aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgbc6UC6IpBs8JsqrNiaWuN3FPDiN-6ed7yh-SQvj3PD0CUFIX4mEukt-3rSIFRf5JFHlD7Zk9lLfC6jsnYQWYDflrWoU5EKHJusz2CDCyQXaRH9_WpPDDKivvcK0KuzLZgchHzpl1f13k-9lAS48SnpY03KwhcxzQcf6gI9MdCOdzw1uOa4PfQr6C-CnIEOOvolALIBhDDh6QTsW5Ckt5vb-G-76E03zVDq_J5vI">
+</div>
+</div>
+</article>
+<!-- Story 3 -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex gap-3.5 items-start">
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2 mb-1.5">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Leo Sterling</span>
+<span class="text-outline-variant text-[10px]">✦</span>
+<span class="font-label-caps text-label-caps text-outline-variant">7 min read</span>
+</div>
+<h4 class="font-headline-sm text-[18px] leading-snug text-on-surface mb-2 tracking-tight">
+              A Winter in Trieste: On James Joyce's Coffee and Notebooks
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-3">
+              Wandering the windblown Adriatic port where exile was transformed into the symphonic cadence of Dubliners.
+            </p>
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline">Literary Travelogue</span>
+<button aria-label="Bookmark story" class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors rounded-full">
+<span class="material-symbols-outlined text-[20px]">bookmark_add</span>
+</button>
+</div>
+</div>
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Misty European historic cafe window looking out onto wet cobblestones in Trieste Italy with an espresso cup and open fountain pen sketchpad on a polished marble cafe table, filmic grainy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsDgGd3PbFpb6ae2mR84b6HoDJLXU6lzNZJFI_FTU-HoqISvmyEKDtt7Ieup1JeFmgAU0CBhMFcJwj37e6L0teGiywv7qJGZw_7N7AJAY5DP0PV2_zCmAa2I9W2kavey7PyTN2uUKfGciU6Er-eFAARm7-9tq4PFnAGP7KuKisgMzdEzQ5o0rCXlhSdkkWM0BQnhtWHh7y_UJh-ixdA1R3VaUyAwGW8W4qVyYmruw">
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Curated Poetry Spotlight (Dusty Rose Pale Card) -->
+<section class="px-margin-mobile pt-5 pb-3">
+<div class="rounded-xl bg-secondary-container text-on-secondary-container p-space-md relative overflow-hidden shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">temp_preferences_custom</span>
+<span class="font-label-caps text-label-caps text-on-secondary-fixed-variant tracking-widest uppercase">Poetic Spotlight</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-secondary-fixed-variant opacity-75">No. 88</span>
+</div>
+<!-- Typographic Excerpt in Literata -->
+<div class="relative py-2 px-1">
+<span class="font-display-lg text-primary-container/40 absolute -top-4 -left-2 select-none leading-none">“</span>
+<blockquote class="font-body-reading text-[17px] leading-relaxed italic text-on-secondary-container pl-3 relative z-10">
+          The afternoon light tilts across the floorboards,<br>
+          measuring what we kept and what we surrendered<br>
+          to the pale whisper of the turning sycamores.
+        </blockquote>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-bright/50 rounded-lg px-3 py-2">
+<div>
+<h5 class="font-headline-sm text-[16px] text-on-surface leading-tight">Three Stanzas for an Autumn Afternoon</h5>
+<p class="font-label-caps text-label-caps text-on-secondary-fixed-variant tracking-wider uppercase mt-0.5">Silvia Reyes · Collected Verse</p>
+</div>
+<button aria-label="Listen to recitation" class="w-9 h-9 rounded-full bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Voices to Follow Section -->
+<section class="px-margin-mobile pt-4 pb-6">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">person_celebrate</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Voices to Follow</h3>
+</div>
+<a class="font-label-caps text-label-caps text-primary tracking-wider uppercase hover:underline" href="#">All Authors</a>
+</div>
+<!-- Mini Author Horizontal Carousel -->
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+<!-- Author 1 -->
+<div class="w-48 shrink-0 p-3.5 bg-surface-container-lowest rounded-xl shadow-sm flex flex-col items-center text-center">
+<div class="w-14 h-14 rounded-full overflow-hidden mb-2.5 bg-surface-container ring-1 ring-primary/20">
+<img class="w-full h-full object-cover" data-alt="Editorial black and white portrait of a female novelist in her late thirties with wire frame spectacles and natural wavy hair, looking thoughtfully off camera in a naturally lit library setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVJoAO6wlHJ3HOkwecuwaBeY3dbzWxg3XWO3i70F3t46SEVJ-yoFn3Fm18TCz0XsP7U32VUre1dm9uC-085FTviDSDE2zTIVkXQMObH3aBOlLVB1D4RV68jiq5wStTIg9HFovz62Fv_i6tj1lyyo49E4Um0MVWRDvf77TXkg1YYSEQChNso6A6x1-CiRsX5gP2Nokm1lkrMJVP_o4AVVh_R5oUqMt9bMpzp4-MVCM">
+</div>
+<h4 class="font-headline-sm text-[15px] text-on-surface leading-snug">Elena Rostova</h4>
+<span class="font-label-caps text-label-caps text-outline tracking-wider uppercase text-[10px] mt-0.5 mb-2">Narrative Non-Fiction</span>
+<p class="font-body-sm text-[12px] leading-snug text-on-surface-variant line-clamp-2 mb-3">
+          Author of 'The Cartography of Solitude'. Chronicler of northern coasts.
+        </p>
+<button class="w-full py-1.5 rounded-lg bg-surface-container-low hover:bg-inverse-surface hover:text-inverse-on-surface text-on-surface font-label-caps text-label-caps tracking-wider uppercase transition-colors">
+          Follow Folio
+        </button>
+</div>
+<!-- Author 2 -->
+<div class="w-48 shrink-0 p-3.5 bg-surface-container-lowest rounded-xl shadow-sm flex flex-col items-center text-center">
+<div class="w-14 h-14 rounded-full overflow-hidden mb-2.5 bg-surface-container ring-1 ring-primary/20">
+<img class="w-full h-full object-cover" data-alt="Sophisticated portrait of a mature essayist with silver cropped hair and charcoal wool turtleneck, ambient warm studio lighting, serene gaze, literary magazine profile style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeuYRo_tLcmVX-TTU0t5UWi0lZWdCWqnoMxNuNxWzFvND5CFV3HLmPmn005-gH2iohxvO0j2uupWBDQ9ULhn40PYhUBPdTeqZblN0gUo8-JIAU-YBLzSVWphiyDl7shc_IrlkYYbl4ybJgRzi060x5XKH9eOsj_gQOqZIh1-NcxXnKVBPDTDk4RQhPGO_5w_ZoQ_8zTh5bC82Mtt1wBThPcsTYge6np8GcgPTqLOE">
+</div>
+<h4 class="font-headline-sm text-[15px] text-on-surface leading-snug">Julian Vane</h4>
+<span class="font-label-caps text-label-caps text-outline tracking-wider uppercase text-[10px] mt-0.5 mb-2">Aesthetics &amp; Form</span>
+<p class="font-body-sm text-[12px] leading-snug text-on-surface-variant line-clamp-2 mb-3">
+          Writing on quiet architecture, typography history, and tactile book arts.
+        </p>
+<button class="w-full py-1.5 rounded-lg bg-surface-container-low hover:bg-inverse-surface hover:text-inverse-on-surface text-on-surface font-label-caps text-label-caps tracking-wider uppercase transition-colors">
+          Follow Folio
+        </button>
+</div>
+<!-- Author 3 -->
+<div class="w-48 shrink-0 p-3.5 bg-surface-container-lowest rounded-xl shadow-sm flex flex-col items-center text-center">
+<div class="w-14 h-14 rounded-full overflow-hidden mb-2.5 bg-surface-container ring-1 ring-primary/20">
+<img class="w-full h-full object-cover" data-alt="Intimate portrait of a young poet and essayist with dark curls resting chin on hand beside a stack of old leather bound volumes, warm chiaroscuro shadow play." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaa6AE3D5HYkrGBamBBtINX73uCNp-8Mi9G9VxuHvFE-JJpvGNsz_oXlc8qVpmK0O5Sx692xJFI1fDSTRedA2JUHrb7NbJlJIsf3dPAjCUzYRuwzuhNVOrg1yPwHBeypk5D2DiiY1wqKnsLfSw7vzmydjdqBp-Ur2G_o7khi6MZ8vwGUGDfATAoxREy3_1ikoQJFR6aC-qCWmg19T0MOSqZ_f-1EKY_EH3eJBMF8Q">
+</div>
+<h4 class="font-headline-sm text-[15px] text-on-surface leading-snug">Mira Thorne</h4>
+<span class="font-label-caps text-label-caps text-outline tracking-wider uppercase text-[10px] mt-0.5 mb-2">Lyric Poetry</span>
+<p class="font-body-sm text-[12px] leading-snug text-on-surface-variant line-clamp-2 mb-3">
+          Prize-winning lyricist exploring translation, myth, and seasonal decay.
+        </p>
+<button class="w-full py-1.5 rounded-lg bg-surface-container-low hover:bg-inverse-surface hover:text-inverse-on-surface text-on-surface font-label-caps text-label-caps tracking-wider uppercase transition-colors">
+          Follow Folio
+        </button>
+</div>
+</div>
+</section>
+<!-- Editorial Colophon Micro-Footer -->
+<footer class="px-margin-mobile pt-2 pb-6 text-center">
+<div class="inline-flex items-center gap-2 text-outline-variant mb-2">
+<span class="h-px w-8 bg-outline-variant/50"></span>
+<span class="material-symbols-outlined text-[16px] text-primary">edit</span>
+<span class="h-px w-8 bg-outline-variant/50"></span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase tracking-widest text-[10px]">
+      EliXR Literary Review · Printed &amp; Dispatched Digitally
+    </p>
+</footer>
+</div>
+<script>
+  // Simple interactive filter pill behavior
+  document.querySelectorAll('#categoryScroll button').forEach(button => {
+    button.addEventListener('click', function() {
+      document.querySelectorAll('#categoryScroll button').forEach(b => {
+        b.className = 'shrink-0 px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all';
+      });
+      this.className = 'shrink-0 px-3.5 py-1.5 rounded-lg bg-inverse-surface text-inverse-on-surface font-label-caps text-label-caps tracking-wider uppercase shadow-sm transition-all';
+    });
+  });
+
+  // Bookmark toggle micro-interaction
+  document.querySelectorAll('button[aria-label="Bookmark story"]').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const icon = this.querySelector('.material-symbols-outlined');
+      if (icon.textContent === 'bookmark_add') {
+        icon.textContent = 'bookmark_added';
+        icon.classList.add('text-primary');
+      } else {
+        icon.textContent = 'bookmark_add';
+        icon.classList.remove('text-primary');
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_24px_rgba(48,41,37,0.05)]" data-active-classes="text-primary font-medium"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors gap-0.5" data-path="reading-sanctuary" href="#"><span class="material-symbols-outlined">history_edu</span><span class="font-label-caps text-label-caps uppercase">Sanctuary</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-12 transition-colors gap-0.5 text-primary font-medium" data-path="curated-discovery" href="#"><span class="material-symbols-outlined">explore</span><span class="font-label-caps text-label-caps uppercase">Discover</span></a><a class="flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-low text-primary shadow-[0_2px_8px_rgba(117,90,42,0.12)] hover:bg-surface-container transition-all -translate-y-1" data-path="writing-studio" href="#"><span class="material-symbols-outlined">edit_note</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors gap-0.5" data-path="personal-archive" href="#"><span class="material-symbols-outlined">local_library</span><span class="font-label-caps text-label-caps uppercase">Archive</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors gap-0.5" data-path="author-folio" href="#"><span class="material-symbols-outlined">account_circle</span><span class="font-label-caps text-label-caps uppercase">Folio</span></a></div></nav>
+
+</body></html>
